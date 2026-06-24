@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Amiri", Georgia, Cambria, serif;
+  --font-bengali: "Hind Siliguri", sans-serif;
+  
+  --color-islamic-emerald: #065f46; /* Emerald 800 */
+  --color-islamic-green: #047857; /* Emerald 700 */
+  --color-islamic-mint: #d1fae5; /* Emerald 100 */
+  
+  --color-gold-50: #fefdf0;
+  --color-gold-100: #fdfad9;
+  --color-gold-200: #fbf3b3;
+  --color-gold-300: #f7e682;
+  --color-gold-400: #f3d452;
+  --color-gold-500: #d4af37; /* Classic Gold */
+  --color-gold-600: #b8912a;
+  --color-gold-700: #937020;
+  --color-gold-800: #74561c;
+  --color-gold-900: #60461b;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-slate-800 bg-slate-50 transition-colors duration-300;
+  }
+  
+  /* Beautiful custom scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-300/60 rounded-full dark:bg-slate-700/60;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-400 dark:bg-slate-600;
+  }
+}
+
+/* Custom Islamic Ornaments & Utility Styles */
+.islamic-pattern {
+  background-color: transparent;
+  background-image: radial-gradient(rgba(212, 175, 55, 0.15) 1px, transparent 0),
+                    radial-gradient(rgba(212, 175, 55, 0.1) 2px, transparent 0);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+.islamic-border {
+  border-image: linear-gradient(to right, #047857, #d4af37, #047857) 1;
+}
+
+.arabic-text {
+  font-family: 'Amiri', serif;
+  line-height: 1.8;
+  direction: rtl;
+}
+
+/* Ripple/Pulse feedback animations */
+@keyframes pulse-gold {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4);
+  }
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 15px 4px rgba(212, 175, 55, 0.6);
+  }
+}
+
+.animate-pulse-gold {
+  animation: pulse-gold 3s infinite;
+}
+
+/* Gentle rotate for background geometric stars */
+@keyframes slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-slow-spin {
+  animation: slow-spin 40s linear infinite;
+}

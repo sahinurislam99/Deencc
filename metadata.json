@@ -1,0 +1,6 @@
+{
+  "name": "Deenix",
+  "description": "Deenix is a beautiful, modern, offline-first Islamic companion app featuring Prayer Times, Azan audio, Step-by-Step Namaz, Essential Duas, Ayatul Kursi, Janaza guide, 99 Names of Allah, Tasbih Counter, and Zikir Tracker with Bengali support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
